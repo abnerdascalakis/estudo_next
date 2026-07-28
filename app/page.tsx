@@ -1,9 +1,12 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import { BeeHome } from "../components/bee-home";
+
+export const metadata: Metadata = {
+  title: "Alma Dourada | Mel artesanal",
+  description:
+    "Mel puro, colhido com cuidado e respeito ao ritmo das abelhas.",
+};
 
 export default function Home() {
-  return (
-   <><div>
-    <h1>pagina home</h1>
-    </div></>
-  );
+  return <BeeHome />;
 }
